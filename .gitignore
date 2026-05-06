@@ -1,0 +1,14 @@
+# Binaries
+kernel-go
+kernel-c
+kernel-rs
+kernel-zig
+kernel-pas
+bench
+*.o
+
+# Results (generated at runtime)
+results/
+
+# IDE
+.hermes/
